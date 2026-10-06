@@ -4,7 +4,7 @@ Avion Hicks — Large Scale Programming, Fall 2026 — Assignment 4
 
 Object-oriented decomposition of the Event Registration business.
 
-## 1–3. Classes, Attributes, and Behaviors
+## 1–3. Classes, Attributes, and Behaviors — 75 points
 
 | Class | Description / Responsibility | Attributes | Behaviors (Methods / Operations) |
 |---|---|---|---|
@@ -21,21 +21,22 @@ Object-oriented decomposition of the Event Registration business.
 | WaitingList | Holds, in order, the attendees waiting for space in a full event. | event, waitingAttendees (ordered) | addAttendee(attendee), removeAttendee(attendee), getNextAttendee(), contains(attendee), isEmpty(), getPosition(attendee) |
 | RegistrationSystem | Coordinates the overall process and enforces the business rules: registration must be open, space must be available, and no duplicate registrations. Maintains all events, venues, and attendees. | events, venues, attendees | addEvent(event), addVenue(venue), addAttendee(attendee), registerAttendee(attendee, event), cancelRegistration(attendee, event), addToWaitingList(attendee, event), promoteFromWaitingList(event), getAttendeesForEvent(event), getEventsForAttendee(attendee), findEvent(eventNumber), findAttendee(attendeeId) |
 
-## 4. Identifying Inheritance
+## 4. Identifying Inheritance — 15 points
 
 | Superclass | Subclass(es) |
 |---|---|
 | Event | ProfessionalConference, TrainingWorkshop, SocialEvent |
 | Attendee | IndividualAttendee, CorporateAttendee |
 
-## 5. References and AI Documentation
+## 5. References and AI Documentation — 10 points
 
 | Resource | URL |
 |---|---|
 | Claude (Anthropic), used through Claude Code in VS Code | https://github.com/Avhix22/LSP_REPO_Large_Scale_Programming/blob/main/src/org/howard/edu/lsp/assignment4/doc/AI_TRANSCRIPT.md |
 
 Claude Code does not produce a public claude.ai share URL the way the web
-chat interface does, so the conversation is recorded in
-[AI_TRANSCRIPT.md](./AI_TRANSCRIPT.md) in this same directory.
+chat interface does, so the full conversation is recorded word for word in
+[AI_TRANSCRIPT.md](./AI_TRANSCRIPT.md) in this same directory, at the URL
+above.
 
 No other external resources were used.
