@@ -12,3 +12,6 @@
 out/
 bin/
 target/
+
+# Downloaded JUnit jar used to compile and run the project tests (see project/README.md)
+lib/
