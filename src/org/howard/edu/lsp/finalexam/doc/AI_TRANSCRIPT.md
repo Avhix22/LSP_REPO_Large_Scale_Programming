@@ -7,7 +7,9 @@ the complete transcript is provided here instead, as the exam instructions
 allow.
 
 How this file was produced: Claude Code saves each conversation on my
-computer, and this file was generated directly from that saved session file.
+computer, and this file was generated directly from those saved session files
+(the conversation continued in a second Claude Code session, which is
+included at the end).
 Every message I typed and every reply Claude gave is reproduced exactly, in
 order (times are Eastern). Pasted text is marked `[pasted:]`. Claude's
 behind-the-scenes tool activity (reading and writing files, compiling,
@@ -754,4 +756,76 @@ The compiler gives 12 minor warnings because some classes rely on Java's automat
 **Me** (Mon Dec 7, 6:30 PM):
 
 > Update the transcript with all messages up to this point and regenerate the transcript. Push the updated transcript to GitHub. Do not make any changes to Question 4.
+
+---
+
+**Claude** (Mon Dec 7, 6:30 PM):
+
+The transcript now runs through your latest request. Let me confirm my previous closing summary made it in, then push only this file.
+
+I regenerated the transcript and pushed it to GitHub (commit `60814a4`). It now includes every message up to and including your request to update it, along with my full closing summary from the previous turn. The commit changed only `src/org/howard/edu/lsp/finalexam/doc/AI_TRANSCRIPT.md`, and the Question 4 folder doesn't exist in the repo.
+
+This reply isn't in the transcript, because it's written after the file was generated. It only confirms the update, so the transcript still shows all the work on Questions 1–3.
+
+You can write Question 4 now. Do it outside this conversation, so the record shows no AI involvement.
+
+---
+
+**Me** (Mon Dec 7, 6:32 PM):
+
+> How can I Open your final exam project in VS Code
+
+---
+
+**Claude** (Mon Dec 7, 6:32 PM):
+
+Your final exam files are in your course repository folder. Open that folder in VS Code; the exam is inside it.
+
+**1. Open the folder**
+
+In VS Code, choose **File → Open Folder…** and select:
+
+```
+Desktop/LSP Assignments/LSP_REPO_Large_Scale_Programming
+```
+
+Or run this in Terminal:
+
+```bash
+open -a "Visual Studio Code" ~/Desktop/"LSP Assignments"/LSP_REPO_Large_Scale_Programming
+```
+
+**2. Find the exam files**
+
+In the Explorer sidebar, go to `src → org → howard → edu → lsp → finalexam`:
+- `question1/`: the payment classes, `PaymentProcessorTest.java`, and `doc/` with `answers.md` and `References.md`
+- `question2/`: the document classes, `DocumentGeneratorTest.java`, and `doc/`
+- `question3/doc/`: `evaluation.md`, `design.md`, `justification.md`, `References.md`
+- `doc/AI_TRANSCRIPT.md`: the AI transcript
+
+To read a `.md` file formatted, open it and press **Cmd+Shift+V**.
+
+**3. Run the tests (optional)**
+
+You'll need the **Extension Pack for Java** from Microsoft, installed from the Extensions panel (Cmd+Shift+X).
+
+1. Open the **Testing** panel (the flask icon on the left).
+2. If it offers **Enable Java Tests**, click it and choose **JUnit Jupiter**. VS Code downloads the JUnit jars into a `lib/` folder, which is already in `.gitignore`.
+3. Click the run button next to `finalexam`. You should see 14 passing tests: 9 for Question 1 and 5 for Question 2.
+
+If the tests don't appear, you may need to add JUnit as a library: in the **Java Projects** panel, click **Referenced Libraries → +** and add the JUnit jar.
+
+---
+
+**Me** (Mon Dec 7, 6:43 PM):
+
+> Update the transcript with all messages up to this point and regenerate the transcript. Push the updated transcript to GitHub. Do not make any changes to Question 4.
+
+---
+
+**Claude** (Mon Dec 7, 6:44 PM):
+
+Found the earlier session's log, so I can regenerate the transcript from it. Checking how it ends now.
+
+The current request was dropped because it arrived bundled with IDE context. Fixing the filter to strip that context instead of skipping the message.
 
