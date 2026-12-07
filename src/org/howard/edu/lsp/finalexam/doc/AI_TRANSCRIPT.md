@@ -718,3 +718,40 @@ Now Question 3's three documents. First, `evaluation.md` (Part A):
 
 Now `design.md` (Part B), with the CRC cards in the required Class / Responsibilities / Collaborators format:
 
+The transcript has all 12 turns and contains no personal details. I'll spot-check where the exam starts:
+
+Final check: compile everything with JavaDoc checks, rerun all exam tests, then commit and push.
+
+Written for: your CSCI 363 instructor, who will grade the exam.
+
+Questions 1–3 are done and pushed to your GitHub repo (commit `de1963c`). **Question 4 is entirely yours.** The exam bans AI for it, so I didn't write anything for it.
+
+**Question 1: Strategy pattern**
+- Each payment method is its own class behind a `PaymentStrategy` interface.
+- `PaymentProcessor` has the required constructor, `setPaymentType` and `processPayment` exactly as specified, and `processPayment` has no if/else on payment type.
+- All 9 tests pass, and the test method names are unchanged.
+
+**Question 2: Factory Method plus Singleton**
+- `DocumentGenerator` is now an abstract class, and each document type has its own generator subclass.
+- `DocumentRegistry` has a private constructor and a `getInstance()` method, so only one registry can exist.
+- All 5 tests pass. A quick client run prints the expected output, ending with "Generator 1 count: 3" and "Generator 2 count: 3".
+- With one class per document type there's no type string left, so the original "Unsupported document type" error can't happen. `answers.md` explains this.
+
+**Question 3:** `evaluation.md` lists seven numbered design problems. `design.md` has the CRC cards in the required format, and `justification.md` ties each card back to a problem.
+
+**References:** each question has its own `References.md` linking to a full transcript of this conversation, `src/org/howard/edu/lsp/finalexam/doc/AI_TRANSCRIPT.md`, made the same way as your Assignment 4 transcript. It shows that I declined Question 4.
+
+**Before you submit:**
+1. **Write Question 4 yourself.** Put `reflection.md` and `References.md` in `src/org/howard/edu/lsp/finalexam/question4/doc/`. Your `References.md` must include the exact sentence "No AI tools or Internet resources were used in preparing this response."
+2. **Refresh the transcript.** It was generated mid-task, so it's missing my last few messages, including this one. Send me any message, like "update the transcript", and I'll regenerate it and push. Do this before writing Question 4, so nothing about Question 4 happens in an AI conversation.
+3. **Check "Other resources" in each References.md.** It says "No other external resources used." If you used your class notes or the textbook for Questions 1–3, add them.
+4. **Read the answers** so you can explain them.
+
+The compiler gives 12 minor warnings because some classes rely on Java's automatic constructor, which has no JavaDoc comment. Every class and public method does have JavaDoc, which is what the exam asks for. During the check I mistakenly printed a "no doc warnings" message even though those warnings appeared.
+
+---
+
+**Me** (Mon Dec 7, 6:30 PM):
+
+> Update the transcript with all messages up to this point and regenerate the transcript. Push the updated transcript to GitHub. Do not make any changes to Question 4.
+
